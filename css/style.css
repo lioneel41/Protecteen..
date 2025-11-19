@@ -1,0 +1,138 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+/* ===== CABECERA Y NAVEGACIÓN ===== */
+header {
+    background: #4B3396;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+
+    /* HEADER FIJO */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 95%;
+    z-index: 1000;
+
+    /* SOMBRA */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo span {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    text-align: center
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+    text-decoration: underline;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+main {
+    padding: 38px;
+    margin-top: 56px; /* espacio para header fijo */
+}
+
+h2 {
+    color: #4B3396;
+    font-size: 36px;
+}
+
+h3 {
+    color: #4B3396;
+    font-size: 28px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #4B3396;
+    font-size: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 800px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    header {
+        flex-direction: column;
+    }
+}
+
+.contact-section {
+    background-color: #f4f4f4;
+    padding: 10px;
+    border-radius: 4px;
+    color: #333;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    border: 1px solid #ccc;
+
+}
+
+img {
+    background-image:url("img/bienvenido.jpeg");
+  width: 400px;
+  height: auto;
+  border-radius: 10px; /* Bordes redondeados */
+  filter: grayscale(0%); /* Efecto de escala de grises */
+}
+img {
+    background-image:url("img/WhatsApp Image 2025-10-17 at 10.32.07.jpeg");
+  width: 300px;
+  height: auto;
+  border-radius: 10px; /* Bordes redondeados */
+  filter: grayscale(0%); /* Efecto de escala de grises */
+}

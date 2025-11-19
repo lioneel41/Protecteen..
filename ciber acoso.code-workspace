@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../codigo del trabajo grupal"
+		},
+		{
+			"path": "../codigo.html"
+		},
+		{
+			"path": "../css"
+		},
+		{
+			"path": "../DOM"
+		},
+		{
+			"path": "../java script"
+		},
+		{
+			"path": "../js"
+		},
+		{
+			"path": "../tienda web"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ciber acoso"
+	}
+}
